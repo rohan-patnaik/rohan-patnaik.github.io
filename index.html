@@ -105,15 +105,19 @@
     <p class="open-line">Open to remote roles, or on-site in San Francisco, Hyderabad, Seattle, New York, Amsterdam, Copenhagen, Frankfurt and Munich.</p>
     <div class="actions">
       <a class="btn btn-solid" href="#shipped">See What I've Shipped</a>
-      <a class="btn" href="https://x.com/ronin_lab">Follow on X</a>
+      <a class="btn" href="https://x.com/ronin_lab" target="_blank" rel="noopener noreferrer">Follow on X</a>
+      <a class="btn btn-solid" href="public/Rohan%20Patnaik%20resume%20v1.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
     </div>
   </div>
 
   <figure class="graph" aria-labelledby="graph-caption">
-    <svg id="graph" viewBox="0 0 440 360" role="img" aria-labelledby="graph-caption"></svg>
+    <div class="stage">
+      <svg id="graph" viewBox="0 0 440 360" role="img" aria-labelledby="graph-caption"></svg>
+      <canvas class="robot-view" data-src="./robot.js" aria-hidden="true"></canvas>
+    </div>
     <figcaption id="graph-caption"><span id="graph-readout">Merged PRs by language</span><span class="hint">Hover or tap a node</span></figcaption>
   </figure>
-  <!-- oss:graph --><script type="application/json" id="oss-data">[{"id":"lexical","label":"lexical","full":"meta/lexical","company":"Meta","short":"Meta","lang":"typescript","prs":2,"stars":"24k"},{"id":"onnxruntime","label":"onnxruntime","full":"microsoft/onnxruntime","company":"Microsoft","short":"Microsoft","lang":"rust, c++","prs":1,"stars":"22k"},{"id":"k6","label":"k6","full":"grafana/k6","company":"Grafana Labs","short":"Grafana","lang":"go","prs":3,"stars":"32k"},{"id":"t3code","label":"t3code","full":"pingdotgg/t3code","company":"T3","short":"T3","lang":"typescript","prs":2,"stars":"54k"},{"id":"osv-scanner","label":"osv-scanner","full":"google/osv-scanner","company":"Google","short":"Google","lang":"go","prs":1,"stars":"11k"},{"id":"docusaurus","label":"docusaurus","full":"meta/docusaurus","company":"Meta","short":"Meta","lang":"typescript","prs":1,"stars":"67k"},{"id":"playwright-python","label":"playwright-python","full":"microsoft/playwright-python","company":"Microsoft","short":"Microsoft","lang":"python","prs":1,"stars":"15k"},{"id":"gogcli","label":"gogcli","full":"openclaw/gogcli","company":"OpenClaw","short":"OpenClaw","lang":"go","prs":2,"stars":"8.6k"},{"id":"goose","label":"goose","full":"aaif-goose/goose","company":"Agentic AI Foundation","short":"AAIF","lang":"rust, c++","prs":1,"stars":"56k"},{"id":"unstructured","label":"unstructured","full":"Unstructured-IO/unstructured","company":"Unstructured","short":"Unstructured","lang":"python","prs":1,"stars":"16k"}]</script><!-- /oss:graph -->
+  <!-- oss:graph --><script type="application/json" id="oss-data">[{"id":"lexical","label":"lexical","full":"meta/lexical","company":"Meta","short":"Meta","lang":"typescript","prs":2,"stars":"24k"},{"id":"onnxruntime","label":"onnxruntime","full":"microsoft/onnxruntime","company":"Microsoft","short":"Microsoft","lang":"rust, c++","prs":1,"stars":"22k"},{"id":"k6","label":"k6","full":"grafana/k6","company":"Grafana Labs","short":"Grafana","lang":"go","prs":3,"stars":"32k"},{"id":"t3code","label":"t3code","full":"pingdotgg/t3code","company":"T3","short":"T3","lang":"typescript","prs":2,"stars":"63k"},{"id":"osv-scanner","label":"osv-scanner","full":"google/osv-scanner","company":"Google","short":"Google","lang":"go","prs":1,"stars":"12k"},{"id":"docusaurus","label":"docusaurus","full":"meta/docusaurus","company":"Meta","short":"Meta","lang":"typescript","prs":1,"stars":"67k"},{"id":"playwright-python","label":"playwright-python","full":"microsoft/playwright-python","company":"Microsoft","short":"Microsoft","lang":"python","prs":1,"stars":"15k"},{"id":"gogcli","label":"gogcli","full":"openclaw/gogcli","company":"OpenClaw","short":"OpenClaw","lang":"go","prs":2,"stars":"8.6k"},{"id":"goose","label":"goose","full":"aaif-goose/goose","company":"Agentic AI Foundation","short":"AAIF","lang":"rust, c++","prs":1,"stars":"57k"},{"id":"unstructured","label":"unstructured","full":"Unstructured-IO/unstructured","company":"Unstructured","short":"Unstructured","lang":"python","prs":1,"stars":"16k"}]</script><!-- /oss:graph -->
 </section>
 
 <section id="shipped" class="sec wrap">
@@ -220,7 +224,7 @@
       </ul>
     </li>
     <li class="row" id="r-t3code">
-      <div class="row-meta"><a class="repo" href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a><span class="company">T3</span><span class="stars">54k ★</span></div>
+      <div class="row-meta"><a class="repo" href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a><span class="company">T3</span><span class="stars">63k ★</span></div>
       <ul class="prs">
         <li><a href="https://github.com/pingdotgg/t3code/pull/12768">#12768</a><span>Made desktop builds report one consistent version across the client, server and package.</span></li>
         <li><a href="https://github.com/pingdotgg/t3code/pull/19923">#19923</a><span>Stopped large image attachments stalling the chat timeline by decoding them asynchronously.</span></li>
@@ -234,13 +238,13 @@
       </ul>
     </li>
     <li class="row" id="r-osv-scanner">
-      <div class="row-meta"><a class="repo" href="https://github.com/google/osv-scanner">google/osv-scanner</a><span class="company">Google</span><span class="stars">11k ★</span></div>
+      <div class="row-meta"><a class="repo" href="https://github.com/google/osv-scanner">google/osv-scanner</a><span class="company">Google</span><span class="stars">12k ★</span></div>
       <ul class="prs">
         <li><a href="https://github.com/google/osv-scanner/pull/2808">#2808</a><span>Removed duplicate vulnerability queries in bulk scans, keeping result order.</span></li>
       </ul>
     </li>
     <li class="row" id="r-botorch">
-      <div class="row-meta"><a class="repo" href="https://github.com/meta-pytorch/botorch">meta-pytorch/botorch</a><span class="company">Meta</span><span class="stars">3.6k ★</span></div>
+      <div class="row-meta"><a class="repo" href="https://github.com/meta-pytorch/botorch">meta-pytorch/botorch</a><span class="company">Meta</span><span class="stars">3.7k ★</span></div>
       <ul class="prs">
         <li><a href="https://github.com/meta-pytorch/botorch/pull/3370">#3370</a><span>Fixed sampling from batched truncated normal distributions, which used to reject batched constraints.</span></li>
         <li><a href="https://github.com/meta-pytorch/botorch/pull/3372">#3372</a><span>Let nonlinear-constrained optimization start from infeasible points, since SLSQP can repair them.</span></li>
@@ -253,7 +257,7 @@
       </ul>
     </li>
     <li class="row" id="r-torchft">
-      <div class="row-meta"><a class="repo" href="https://github.com/meta-pytorch/torchft">meta-pytorch/torchft</a><span class="company">Meta</span><span class="stars">553 ★</span></div>
+      <div class="row-meta"><a class="repo" href="https://github.com/meta-pytorch/torchft">meta-pytorch/torchft</a><span class="company">Meta</span><span class="stars">554 ★</span></div>
       <ul class="prs">
         <li><a href="https://github.com/meta-pytorch/torchft/pull/356">#356</a><span>Made checkpoint transfers honour the transport's configured timeout by default.</span></li>
       </ul>
@@ -278,7 +282,7 @@
       </ul>
     </li>
     <li class="row" id="r-goose">
-      <div class="row-meta"><a class="repo" href="https://github.com/aaif-goose/goose">aaif-goose/goose</a><span class="company">Agentic AI Foundation</span><span class="stars">56k ★</span></div>
+      <div class="row-meta"><a class="repo" href="https://github.com/aaif-goose/goose">aaif-goose/goose</a><span class="company">Agentic AI Foundation</span><span class="stars">57k ★</span></div>
       <ul class="prs">
         <li><a href="https://github.com/aaif-goose/goose/pull/12516">#12516</a><span>Kept session context alive across the agent's reply lifecycle, including ACP delegation and resumes.</span></li>
       </ul>
@@ -311,7 +315,7 @@
         <p class="steps"><span class="current">Lead ML Engineer</span><span>(prev. Senior ML Engineer)</span></p>
         <ul class="points">
           <li><strong>Feature engineering track:</strong> built configurable data preparation in Python, PySpark and SQL (source filtering, missing-value handling, query profiling and custom features), with LangGraph review workflows behind FastAPI that validate each plan before approved configs move to the next stage.</li>
-          <li><strong>ML orchestration and training:</strong> built reusable scikit-learn training for six classification and regression algorithms with held-out evaluation and saved inference pipelines, made every run traceable in Databricks and MLflow, and added pytest regression coverage for bad feature and preprocessing settings.</li>
+          <li><strong>ML orchestration and training:</strong> built reusable ML pipelines for model training and evaluation, with experiment tracking in Databricks and MLflow and saved inference pipelines.</li>
         </ul>
         <p class="tools">Python, PySpark, SQL, Databricks, Unity Catalog, MLflow, scikit-learn, LangGraph, LangChain, FastAPI, Pydantic, pytest</p>
       </div>
